@@ -3,21 +3,101 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
-<title>RA Admin Panel</title>
-<meta name="theme-color" content="#1f3a5f">
+<title>Condo admin panel</title>
+<meta name="description" content="Open the condo admin panel with your Google account.">
+<meta name="theme-color" content="#14302B">
 <meta name="apple-mobile-web-app-capable" content="yes">
-<meta name="apple-mobile-web-app-title" content="RA Admin">
+<meta name="apple-mobile-web-app-title" content="Admin">
 <link rel="manifest" href="manifest.json">
 <link rel="icon" href="icon.svg" type="image/svg+xml">
 <link rel="apple-touch-icon" href="icon.svg">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Instrument+Sans:wght@400;600;700&display=swap" rel="stylesheet">
 <meta http-equiv="refresh" content="0;url=https://script.google.com/macros/s/AKfycbxwu2G46-CVSSOsSCknAcjXRJdpswVMnCn0TcR68IwZ5iuB1CiXjLYnD1fpUhggLURa_A/exec?page=admin">
 <style>
-  body { font-family: system-ui, sans-serif; margin: 0; min-height: 100vh; display: grid; place-items: center; background: #f5f7fa; color: #1f3a5f; }
-  a { color: #1f3a5f; }
+  :root {
+    --ink: #14302B;
+    --paper: #EEF2EF;
+    --signal: #F5B82E;
+    --muted: #5E706A;
+    --line: #C9D5CF;
+  }
+  @media (prefers-color-scheme: dark) {
+    :root:not([data-theme="light"]) {
+      --ink: #EEF2EF;
+      --paper: #0F201C;
+      --signal: #F5B82E;
+      --muted: #9FB3AB;
+      --line: #2A4540;
+    }
+  }
+  :root[data-theme="dark"] {
+    --ink: #EEF2EF;
+    --paper: #0F201C;
+    --muted: #9FB3AB;
+    --line: #2A4540;
+  }
+  * { box-sizing: border-box; }
+  body {
+    margin: 0;
+    min-height: 100vh;
+    background: var(--paper);
+    color: var(--ink);
+    font-family: "Instrument Sans", system-ui, sans-serif;
+    display: flex;
+    align-items: center;
+    padding: 24px 16px;
+  }
+  main { width: 100%; max-width: 420px; margin: 0 auto; }
+  h1 { font-size: 2rem; line-height: 1.1; font-weight: 700; margin: 0 0 12px; letter-spacing: -0.01em; }
+  p { margin: 0 0 20px; line-height: 1.5; color: var(--muted); }
+  .cta {
+    display: block;
+    width: 100%;
+    padding: 16px;
+    background: var(--signal);
+    color: #14302B;
+    font: inherit;
+    font-weight: 700;
+    font-size: 1.05rem;
+    text-align: center;
+    text-decoration: none;
+    border-radius: 12px;
+  }
+  .cta:focus-visible { outline: 3px solid var(--ink); outline-offset: 3px; }
+  .steps {
+    margin: 32px 0 0;
+    padding: 0;
+    border-top: 1px solid var(--line);
+    list-style: none;
+  }
+  .steps li {
+    padding: 14px 0;
+    border-bottom: 1px solid var(--line);
+    font-size: 0.95rem;
+  }
+  .steps strong { color: var(--ink); }
+  .steps span { color: var(--muted); }
+  .note { font-size: 0.85rem; margin: 16px 0 0; }
+  @media (prefers-reduced-motion: no-preference) {
+    main { animation: rise 420ms ease-out both; }
+    @keyframes rise { from { opacity: 0; transform: translateY(8px); } to { opacity: 1; transform: none; } }
+  }
 </style>
 </head>
 <body>
-<p>Opening Admin Panel&hellip; <a href="https://script.google.com/macros/s/AKfycbxwu2G46-CVSSOsSCknAcjXRJdpswVMnCn0TcR68IwZ5iuB1CiXjLYnD1fpUhggLURa_A/exec?page=admin">tap here if not redirected</a></p>
+<main>
+  <h1>Condo admin panel</h1>
+  <p>Sign in with your Google account. For management staff only.</p>
+  <a class="cta" href="https://script.google.com/macros/s/AKfycbxwu2G46-CVSSOsSCknAcjXRJdpswVMnCn0TcR68IwZ5iuB1CiXjLYnD1fpUhggLURa_A/exec?page=admin">Open admin panel</a>
+  <p class="note">Opening the panel now. If nothing happens, tap the button above.</p>
+
+  <ol class="steps">
+    <li><strong>Android:</strong> <span>open this page in Chrome, tap the menu, then Add to home screen.</span></li>
+    <li><strong>iPhone:</strong> <span>open this page in Safari, tap Share, then Add to Home Screen.</span></li>
+  </ol>
+</main>
 <script>
   location.replace("https://script.google.com/macros/s/AKfycbxwu2G46-CVSSOsSCknAcjXRJdpswVMnCn0TcR68IwZ5iuB1CiXjLYnD1fpUhggLURa_A/exec?page=admin");
 </script>

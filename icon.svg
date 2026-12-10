@@ -1,4 +1,13 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512">
-  <rect width="512" height="512" rx="96" fill="#1f3a5f"/>
-  <text x="256" y="320" font-family="system-ui, sans-serif" font-size="210" font-weight="700" text-anchor="middle" fill="#ffffff">RA</text>
+  <rect width="512" height="512" rx="112" fill="#14302B"/>
+  <rect x="160" y="112" width="192" height="288" fill="#EEF2EF"/>
+  <g fill="#14302B">
+    <rect x="194" y="150" width="46" height="40"/>
+    <rect x="272" y="150" width="46" height="40"/>
+    <rect x="194" y="214" width="46" height="40"/>
+    <rect x="272" y="214" width="46" height="40"/>
+    <rect x="194" y="278" width="46" height="40"/>
+    <rect x="272" y="278" width="46" height="40"/>
+  </g>
+  <rect x="226" y="340" width="60" height="60" fill="#F5B82E"/>
 </svg>
